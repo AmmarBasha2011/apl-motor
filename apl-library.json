@@ -1,18 +1,19 @@
 {
-  "name": "motor",
-  "version": "1.0.0",
-  "title": "مكتبة motor للغة APL",
-  "description": "موصل MongoDB غير المتزامن. كلمات عربية للغة APL تلف حزمة motor.",
-  "entry": "motor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "motor"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "motor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-motor"
+ "name": "motor",
+ "version": "1.0.0",
+ "title": "مكتبة motor للغة APL",
+ "description": "موصل MongoDB غير المتزامن. كلمات عربية للغة APL تلف حزمة motor.",
+ "entry": "motor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "motor"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "motor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-motor",
+ "package": "motor"
 }
